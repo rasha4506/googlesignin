@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "963796853836",
+    "project_id": "bank-5d636",
+    "storage_bucket": "bank-5d636.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:963796853836:android:250d377cb5ddee422500e9",
+        "android_client_info": {
+          "package_name": "com.example.googlesignin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXPoamJnOzN3kWmRv2faioYK5wRXrn_9g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:963796853836:android:45a03b40f7ec9dec2500e9",
+        "android_client_info": {
+          "package_name": "com.example.rushlogin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXPoamJnOzN3kWmRv2faioYK5wRXrn_9g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
